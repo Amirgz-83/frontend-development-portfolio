@@ -1,0 +1,25 @@
+{
+  "users": [],
+  "musics": [
+    {
+      "title": "musicName",
+      "body": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, aspernatur. Laborum ipsa nihil distinctio vero neque, totam vitae fugit dolores.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJHdLegOgLdzsqykbdKfG67aAF-6hS8EH0Q&s"
+    },
+    {
+      "title": "musicName",
+      "body": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, aspernatur. Laborum ipsa nihil distinctio vero neque, totam vitae fugit dolores.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-U3Ah9ZSRxV_VY-lxko-ODfwUVuoMTCu-Fw&s"
+    },
+    {
+      "title": "musicName",
+      "body": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, aspernatur. Laborum ipsa nihil distinctio vero neque, totam vitae fugit dolores.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2THxMDspyOlR21QIJMoc2ubpFXKfVLnr-iw&s"
+    },
+    {
+      "title": "musicName",
+      "body": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam, aspernatur. Laborum ipsa nihil distinctio vero neque, totam vitae fugit dolores.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVJQ6VOHZ_dgSga_v9HzUS7abYUZ_WuQSCA&s"
+    }
+  ]
+}
